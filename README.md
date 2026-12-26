@@ -2,6 +2,9 @@
 
 # DocQuery AI: document Q&A with citations
 
+<p align="center"><a href="https://docquery-ai-zubairlabs.streamlit.app/"><b>▶ Open the live app: docquery-ai-zubairlabs.streamlit.app</b></a></p>
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://docquery-ai-zubairlabs.streamlit.app/)
 [![CI](https://github.com/muhammadzubair-data/docquery-ai-document-qa-citations/actions/workflows/ci.yml/badge.svg)](https://github.com/muhammadzubair-data/docquery-ai-document-qa-citations/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue)
 ![Streamlit](https://img.shields.io/badge/streamlit-1.52-red)
@@ -16,6 +19,14 @@ refund terms, product FAQs. It runs fully locally with classical retrieval (BM25
 of the three). No paid APIs and no model downloads.
 
 ![Asking questions](assets/screenshots/ask_answers.png)
+
+## Live app
+
+**https://docquery-ai-zubairlabs.streamlit.app/** runs on Streamlit Community Cloud, deployed from `app.py` on `main` with Python 3.11.
+
+Checked in a browser after deployment on 26 Dec 2026: the Ask page loads the 7 sample documents (48 passages), and the example "What should I do if my laptop is stolen?" is answered with High confidence, quoted from Information Security Policy › Devices.
+
+The free tier puts the app to sleep after a while without visitors; the first visit after that takes about a minute to wake it. Uploaded files live only in your browser session.
 
 ## What it does
 
