@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" font-family="Inter,Segoe UI,Arial,sans-serif">
+<rect width="960" height="300" rx="16" fill="#f6f7fd"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6366f1"/></marker></defs>
+<g font-size="13" fill="#1e1b4b">
+<rect x="24" y="60" width="160" height="180" rx="12" fill="#fff" stroke="#c7d2fe"/>
+<text x="104" y="88" text-anchor="middle" font-weight="700">Documents</text>
+<text x="104" y="118" text-anchor="middle">Markdown · text</text><text x="104" y="140" text-anchor="middle">PDF (pypdf, pages)</text>
+<text x="104" y="162" text-anchor="middle">Word (python-docx)</text><text x="104" y="196" text-anchor="middle" fill="#6b7280" font-size="12">7 samples + uploads</text>
+<rect x="224" y="60" width="160" height="180" rx="12" fill="#fff" stroke="#c7d2fe"/>
+<text x="304" y="88" text-anchor="middle" font-weight="700">Chunking</text>
+<text x="304" y="118" text-anchor="middle">sections → passages</text><text x="304" y="140" text-anchor="middle">whole sentences</text>
+<text x="304" y="162" text-anchor="middle">~120 words, 1 overlap</text><text x="304" y="196" text-anchor="middle" fill="#6b7280" font-size="12">doc · section · page kept</text>
+<rect x="424" y="40" width="200" height="220" rx="12" fill="#fff" stroke="#c7d2fe"/>
+<text x="524" y="68" text-anchor="middle" font-weight="700">Retrieval</text>
+<rect x="444" y="82" width="160" height="30" rx="8" fill="#eef2ff"/><text x="524" y="102" text-anchor="middle">BM25</text>
+<rect x="444" y="118" width="160" height="30" rx="8" fill="#eef2ff"/><text x="524" y="138" text-anchor="middle">TF-IDF (1–2 grams)</text>
+<rect x="444" y="154" width="160" height="30" rx="8" fill="#eef2ff"/><text x="524" y="174" text-anchor="middle">LSA (truncated SVD)</text>
+<rect x="444" y="198" width="160" height="34" rx="8" fill="#4f46e5"/><text x="524" y="220" text-anchor="middle" fill="#fff" font-weight="600">Hybrid: rank fusion</text>
+<rect x="664" y="60" width="272" height="180" rx="12" fill="#fff" stroke="#c7d2fe"/>
+<text x="800" y="88" text-anchor="middle" font-weight="700">Extractive answer</text>
+<text x="800" y="118" text-anchor="middle">score sentences in top 3 passages</text>
+<text x="800" y="140" text-anchor="middle">quote best sentence(s) verbatim</text>
+<text x="800" y="162" text-anchor="middle">citation: document › section (page)</text>
+<text x="800" y="184" text-anchor="middle">confidence from question coverage</text>
+<text x="800" y="212" text-anchor="middle" fill="#b4471a" font-weight="600">coverage &lt; 50% → decline</text>
+</g>
+<g stroke="#6366f1" stroke-width="2.5" marker-end="url(#a)"><line x1="186" y1="150" x2="220" y2="150"/><line x1="386" y1="150" x2="420" y2="150"/><line x1="626" y1="150" x2="660" y2="150"/></g>
+<text x="480" y="284" text-anchor="middle" font-size="12" fill="#6b7280">Runs locally with scikit-learn. No paid APIs, no model downloads.</text>
+</svg>
